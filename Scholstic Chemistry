@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Chemistry - بحث في الهيدروكربونات</title>
+
+    <style>
+        body {
+            font-family: "Arial", sans-serif;
+            margin: 0;
+            background-color: #f4f7fb;
+            line-height: 1.8;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #16325c;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+
+        footer {
+            background-color: #1e3c72;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        .highlight {
+            background-color: #eef3ff;
+            padding: 10px;
+            border-right: 4px solid #2a5298;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>School Chemistry</h1>
+    <p>بحث مبسط في الهيدروكربونات</p>
+</header>
+
+<nav>
+    <a href="#intro">المقدمة</a>
+    <a href="#types">أنواع الهيدروكربونات</a>
+    <a href="#distillation">التقطير التجزيئي</a>
+    <a href="#environment">الأثر البيئي</a>
+</nav>
+
+<div class="container">
+
+    <section id="intro">
+        <h2>المقدمة</h2>
+        <p>
+            تُصنَّف الهيدروكربونات ضمن مركبات الكيمياء العضوية، وهي تتكون أساسًا من عنصرين فقط:
+            الكربون (C) والهيدروجين (H). وسُمِّيت بهذا الاسم لأنها تحتوي على هذين العنصرين حصراً.
+            تُعد الهيدروكربونات أساس مصادر الطاقة في العالم، إذ يشكل النفط مزيجًا من مركبات هيدروكربونية
+            متعددة تختلف في خصائصها الفيزيائية والكيميائية.
+        </p>
+
+        <div class="highlight">
+            النفط ليس مادة واحدة، بل مزيج معقد من آلاف المركبات الهيدروكربونية المختلفة.
+        </div>
+    </section>
+
+    <section id="types">
+        <h2>أنواع الهيدروكربونات</h2>
+
+        <p>
+            تنقسم الهيدروكربونات إلى ثلاثة أنواع رئيسية:
+        </p>
+
+        <p>
+            <strong>1- المشبعة (الألكانات):</strong>
+            تحتوي على روابط أحادية فقط بين ذرات الكربون (C–C).
+            تمتاز بالاستقرار النسبي، ومن أمثلتها مكونات الغاز الطبيعي.
+        </p>
+
+        <p>
+            <strong>2- غير المشبعة (الألكينات والألكاينات):</strong>
+            تحتوي على روابط مزدوجة (C=C) أو ثلاثية (C≡C).
+            تكون أكثر نشاطًا كيميائيًا، وتدخل في صناعة البلاستيك والعديد من المنتجات الصناعية.
+        </p>
+
+        <p>
+            <strong>3- العطرية (الأروماتية):</strong>
+            تحتوي على حلقات مستقرة ذات نظام إلكتروني مميز.
+            تتميز باستقرار كيميائي عالٍ وتستخدم في صناعة المذيبات والوقود وبعض المواد الصناعية.
+        </p>
+    </section>
+
+    <section id="distillation">
+        <h2>استخلاص الوقود والتقطير التجزيئي</h2>
+
+        <p>
+            لا يمكن استخدام النفط الخام مباشرة، لذلك يتم فصله عبر عملية تُسمى
+            <strong>التقطير التجزيئي</strong>.
+            يُسخن النفط الخام إلى درجات حرارة قد تصل إلى 400°C حتى يتحول إلى بخار.
+        </p>
+
+        <p>
+            يدخل البخار إلى برج تقطير طويل، تكون حرارته مرتفعة في الأسفل وأقل في الأعلى.
+            عند وصول كل مركب إلى منطقة تقل فيها درجة الحرارة عن درجة غليانه،
+            يتكثف ويتحول إلى سائل، ثم يُجمع في صوانٍ مخصصة.
+        </p>
+    </section>
+
+    <section id="environment">
+        <h2>الأثر البيئي</h2>
+
+        <p>
+            يؤدي احتراق الهيدروكربونات إلى إنتاج غاز ثاني أكسيد الكربون (CO₂)،
+            وهو أحد الغازات المسببة للاحتباس الحراري.
+            يؤدي تراكمه في الغلاف الجوي إلى ارتفاع درجة حرارة الأرض وتغير المناخ.
+        </p>
+
+        <p>
+            كما تنتج بعض المصانع أكاسيد الكبريت والنيتروجين،
+            والتي قد تتفاعل مع بخار الماء في الجو لتكوين أمطار حمضية،
+            مثل حمض الكبريتيك، مما يؤثر سلبًا على البيئة والتربة والمياه.
+        </p>
+    </section>
+
+</div>
+
+<footer>
+    © 2026 School Chemistry | Educational Project
+</footer>
+
+</body>
+</html>
